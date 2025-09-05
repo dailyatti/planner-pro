@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm audit:*)",
+      "Bash(npm run build:*)",
+      "WebFetch(domain:aixtzwimdjbsojejcpft.supabase.co)",
+      "Bash(npm install:*)",
+      "Bash(supabase:*)",
+      "Read(//c/Users/djatt/Downloads/**)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run lint)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
